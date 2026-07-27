@@ -1,0 +1,531 @@
+/* ===========================
+   VARIABLES
+=========================== */
+:root {
+    --primary: #B88A98;
+    --primary-hover: #a17381;
+    --secondary: #EADFD8;
+    --accent: #8D6E63;
+    --dark: #333333;
+    --light: #FAF7F5;
+    --white: #ffffff;
+    --radius: 16px;
+    --shadow: 0 12px 30px rgba(0,0,0,.08);
+}
+
+/* ===========================
+   RESET & GLOBAL
+=========================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: var(--light);
+    color: var(--dark);
+    line-height: 1.8;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+.container {
+    width: min(1200px, 90%);
+    margin: 0 auto;
+}
+
+/* ===========================
+   TITRES
+=========================== */
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title span {
+    color: var(--primary);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: .9rem;
+    font-weight: 600;
+}
+
+.section-title h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 3rem;
+    margin-top: 5px;
+}
+
+/* ===========================
+   HEADER & NAVIGATION
+=========================== */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(255,255,255,.95);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+    box-shadow: 0 4px 20px rgba(0,0,0,.05);
+    transition: background 0.3s, box-shadow 0.3s;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+}
+
+.logo img {
+    height: 55px;
+    width: auto;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    transition: .3s;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: var(--primary);
+}
+
+#menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.8rem;
+    color: var(--dark);
+    cursor: pointer;
+}
+
+/* ===========================
+   BOUTONS
+=========================== */
+.btn-primary,
+.btn-secondary,
+.btn-header {
+    display: inline-block;
+    padding: 12px 28px;
+    border-radius: 50px;
+    transition: all .3s ease;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    text-align: center;
+}
+
+.btn-primary,
+.btn-header {
+    background: var(--primary);
+    color: white;
+}
+
+.btn-primary:hover,
+.btn-header:hover {
+    background: var(--primary-hover);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow);
+}
+
+.btn-secondary {
+    border: 2px solid var(--primary);
+    color: var(--primary);
+    background: transparent;
+}
+
+.btn-secondary:hover {
+    background: var(--primary);
+    color: white;
+}
+
+/* ===========================
+   HERO
+=========================== */
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    padding-top: 100px;
+    padding-bottom: 60px;
+}
+
+.hero-logo {
+    width: 100%;             /* Prend toute la largeur */
+    max-width: 100%;        /* Retire la limite de 600px */
+    height: auto;           /* Conserve le ratio d'aspect */
+    max-height: 600px;      /* Définit une hauteur max pour conserver le format rectangulaire */
+    object-fit: cover;      /* S'adapte au format rectangulaire sans déformer l'image */
+    border-radius: var(--radius); /* Optionnel : arrondit légèrement les coins si désiré */
+    margin: 0 auto 30px auto;
+    display: block;
+}
+
+.hero-content {
+    width: 100%;
+    max-width: 100%; /* Permet à l'image de prendre toute la largeur de l'écran */
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.hero .subtitle {
+    color: var(--primary);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-size: 0.95rem;
+    font-weight: 600;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.hero h1 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 3.8rem;
+    line-height: 1.2;
+    margin: 15px 0 25px 0;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    margin-bottom: 35px;
+    color: #555;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* ===========================
+   ABOUT & SERVICES
+=========================== */
+.about, .services, .portfolio, .process, .contact {
+    padding: 80px 0;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.about-image img {
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    width: 100%;
+}
+
+.about-content h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    margin-bottom: 15px;
+    color: #555;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 35px 25px;
+    border-radius: var(--radius);
+    text-align: center;
+    transition: transform .35s ease, box-shadow .35s ease;
+    box-shadow: var(--shadow);
+}
+
+.card i {
+    font-size: 2.5rem;
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    margin-bottom: 12px;
+    color: var(--dark);
+}
+
+.card p {
+    font-size: 0.95rem;
+    color: #666;
+}
+
+/* ===========================
+   PORTFOLIO
+=========================== */
+.portfolio-filter {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 40px;
+}
+
+.portfolio-filter button {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 50px;
+    padding: 10px 22px;
+    cursor: pointer;
+    transition: .3s;
+    font-weight: 500;
+}
+
+.portfolio-filter button.active,
+.portfolio-filter button:hover {
+    background: var(--primary);
+    color: white;
+    border-color: var(--primary);
+}
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.portfolio-item {
+    background: white;
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: transform .35s ease;
+    padding: 12px;
+}
+
+.portfolio-item img {
+    width: 100%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    border-radius: calc(var(--radius) - 4px);
+}
+
+.portfolio-content {
+    padding: 15px 5px 5px 5px;
+    text-align: center;
+}
+
+.portfolio-content h3 {
+    font-size: 1.15rem;
+    margin-bottom: 5px;
+}
+
+.portfolio-content p {
+    color: #777;
+    font-size: .9rem;
+}
+
+/* ===========================
+   PROCESS
+=========================== */
+.steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.step {
+    background: white;
+    padding: 30px 20px;
+    border-radius: var(--radius);
+    text-align: center;
+    box-shadow: var(--shadow);
+}
+
+.number {
+    width: 55px;
+    height: 55px;
+    background: var(--primary);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px auto;
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+
+/* ===========================
+   CONTACT
+=========================== */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+}
+
+.contact-info {
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-info i {
+    color: var(--primary);
+    margin-right: 10px;
+}
+
+.contact form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact input,
+.contact textarea {
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-family: inherit;
+    width: 100%;
+    outline: none;
+}
+
+.contact input:focus,
+.contact textarea:focus {
+    border-color: var(--primary);
+}
+
+#form-message {
+    margin-top: 10px;
+    font-weight: 600;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+footer {
+    background: white;
+    padding: 40px 0;
+    text-align: center;
+    border-top: 1px solid #eee;
+}
+
+.footer-logo {
+    width: 180px;
+    margin: 0 auto 15px auto;
+}
+
+/* ===========================
+   ANIMATIONS & DYNAMIQUES
+=========================== */
+.hidden {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity .6s ease, transform .6s ease;
+}
+
+.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+header.scrolled {
+    box-shadow: 0 10px 30px rgba(0,0,0,.08);
+}
+
+.top-button {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    background: var(--primary);
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transition: all .3s ease;
+    box-shadow: var(--shadow);
+    z-index: 999;
+}
+
+.top-button.visible {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* ===========================
+   RESPONSIVE (MOBILE / TABLET)
+=========================== */
+@media (max-width: 900px) {
+    #menu-btn {
+        display: block;
+    }
+
+    nav {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: white;
+        box-shadow: 0 10px 20px rgba(0,0,0,.1);
+        display: none;
+    }
+
+    nav.active {
+        display: block;
+    }
+
+    nav ul {
+        flex-direction: column;
+        padding: 20px;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .btn-header {
+        display: none;
+    }
+
+    .about-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 2.8rem;
+    }
+}

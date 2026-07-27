@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maison Bloom - Créations florales & coffrets sur mesure</title>
+    <meta name="description" content="Maison Bloom - Création de bouquets, coffrets sur mesure et cadeaux personnalisés en Île-de-France et livraison dans toute la France.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <img src="logo2.png" alt="Logo Maison Bloom">
+            </a>
+
+            <nav id="nav-menu">
+                <ul>
+                    <li><a href="#about">À propos</a></li>
+                    <li><a href="#services">Prestations</a></li>
+                    <li><a href="#portfolio">Créations</a></li>
+                    <li><a href="#process">Commander</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <a href="#contact" class="btn-header">Demander un devis</a>
+
+            <button id="menu-btn" aria-label="Ouvrir le menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-content">
+                <img src="logopasflou.png" class="hero-logo" alt="Maison Bloom Logo">
+                <span class="subtitle">Bouquets • Cadeaux • Création sur mesure</span>
+                <h1>Maison Bloom, l'art des créations uniques et personnalisées</h1>
+                <p>Maison Bloom imagine des créations uniques faites avec soin : bouquets cadeaux, coffrets personnalisés, paniers cadeaux et fleurs confectionnées, à offrir ou à s'offrir.</p>
+
+                <div class="hero-buttons">
+                    <a href="#portfolio" class="btn-primary">Voir mes créations</a>
+                    <a href="#contact" class="btn-secondary">Commander</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container about-grid">
+                <div class="about-image">
+                    <img src="logo2.png" alt="À propos de Maison Bloom">
+                </div>
+                <div class="about-content">
+                    <h2>À propos de moi</h2>
+                    <p>Bienvenue chez <strong>Maison Bloom</strong>.</p>
+                    <p>Chaque création Maison Bloom est réalisée à la main avec passion afin d'offrir des cadeaux uniques, personnalisés et remplis de délicatesse.</p>
+                    <p>Nos créations sont disponibles partout en Île-de-France, avec remise en main propre, ainsi que dans toute la France grâce à une expédition soignée.</p>
+                    <a href="#contact" class="btn-primary">Poser une question</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="services">
+            <div class="container">
+                <div class="section-title">
+                    <span>Mes prestations</span>
+                    <h2>Des créations adaptées à vos besoins</h2>
+                </div>
+                <div class="services-grid">
+                    <article class="card">
+                        <i class="fa-solid fa-basket-shopping"></i>
+                        <h3>Panier cadeau</h3>
+                        <p>Création de panier cadeau avec fleurs artificielles, naturelles ou faites main.</p>
+                    </article>
+                    <article class="card">
+                        <i class="fa-solid fa-fan"></i>
+                        <h3>Bouquet</h3>
+                        <p>Bouquet fait avec fleurs faites main ou naturelles avec des cadeaux personnalisés.</p>
+                    </article>
+                    <article class="card">
+                        <i class="fa-solid fa-gift"></i>
+                        <h3>Coffret beauté</h3>
+                        <p>Des boîtes élégantes garnies de créations florales et soins d'exception.</p>
+                    </article>
+                    <article class="card">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        <h3>Création de fleur</h3>
+                        <p>Des fleurs et créations originales entièrement faites à la main avec des tiges de chenille.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="portfolio">
+            <div class="container">
+                <div class="section-title">
+                    <span>Mes créations</span>
+                    <h2>Découvrez mes réalisations</h2>
+                </div>
+
+                <div class="portfolio-filter">
+                    <button class="active" data-filter="all">Tous</button>
+                    <button data-filter="coffret">Coffrets</button>
+                    <button data-filter="bouquet">Bouquets</button>
+                </div>
+
+                <div class="portfolio-grid">
+                    <div class="portfolio-item coffret">
+                        <img src="1 - Grande.png" alt="Coffret anniversaire">
+                        <div class="portfolio-content">
+                            <h3>Coffret anniversaire</h3>
+                            <p>Composition personnalisée avec fleurs et des cadeaux de votre choix.</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item coffret">
+                        <img src="2.jpeg" alt="Boîte cadeau">
+                        <div class="portfolio-content">
+                            <h3>Boîte cadeau</h3>
+                            <p>Une création élégante avec parfum et montre.</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item bouquet">
+                        <img src="3.jpeg" alt="Composition florale">
+                        <div class="portfolio-content">
+                            <h3>Composition florale</h3>
+                            <p>Arrangement floral pour émerveiller vos cadeaux.</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item coffret">
+                        <img src="4.jpeg" alt="Panier soins de cheveux">
+                        <div class="portfolio-content">
+                            <h3>Panier soins de cheveux</h3>
+                            <p>Un coffret raffiné avec des produits de soins et fleurs.</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item coffret">
+                        <img src="6.jpeg" alt="Coffret sac à main">
+                        <div class="portfolio-content">
+                            <h3>Coffret sac à main</h3>
+                            <p>Un coffret élégant pour présenter votre sac.</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item bouquet">
+                        <img src="7.jpeg" alt="Bouquet peluche">
+                        <div class="portfolio-content">
+                            <h3>Bouquet peluche</h3>
+                            <p>Bouquet original avec peluche et des fleurs faites main.</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item coffret">
+                        <img src="8.jpeg" alt="Coffret vitrine">
+                        <div class="portfolio-content">
+                            <h3>Coffret vitrine</h3>
+                            <p>Présentation haut de gamme et personnalisée.</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item bouquet">
+                        <img src="9.png" alt="Bouquet Make-up">
+                        <div class="portfolio-content">
+                            <h3>Bouquet Make-up</h3>
+                            <p>Bouquet avec vos produits préférés.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="process" class="process">
+            <div class="container">
+                <div class="section-title">
+                    <span>Comment ça fonctionne ?</span>
+                    <h2>Commander en quelques étapes</h2>
+                </div>
+                <div class="steps">
+                    <div class="step">
+                        <div class="number">1</div>
+                        <h3>Prise de contact</h3>
+                        <p>Contactez-moi via le formulaire, par e-mail ou sur les réseaux sociaux.</p>
+                    </div>
+                    <div class="step">
+                        <div class="number">2</div>
+                        <h3>Échange</h3>
+                        <p>Nous discutons de vos besoins pour créer une proposition personnalisée.</p>
+                    </div>
+                    <div class="step">
+                        <div class="number">3</div>
+                        <h3>Validation & Création</h3>
+                        <p>On valide ensemble et je commence la confection de votre commande.</p>
+                    </div>
+                    <div class="step">
+                        <div class="number">4</div>
+                        <h3>Livraison</h3>
+                        <p>Retrait en main propre ou envoi postal soigné selon votre préférence.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container contact-grid">
+                <div>
+                    <h2>Me contacter</h2>
+                    <p>Une idée ? Une question ? N'hésitez pas à me contacter directement :</p>
+                    <div class="contact-info">
+                        <p><i class="fa-solid fa-envelope"></i> contact.maisonbloomfrance@gmail.com</p>
+                        <p>
+                            <i class="fa-brands fa-instagram"></i>
+                            <a href="https://www.instagram.com/maison.bloom.fr/" target="_blank" rel="noopener" class="social-link">@maison.bloom.fr</a>
+                        </p>
+                        <p>
+                            <i class="fa-brands fa-tiktok"></i>
+                            <a href="https://www.tiktok.com/@maisonbloomfrance" target="_blank" rel="noopener" class="social-link">@maisonbloomfrance</a>
+                        </p>
+                    </div>
+                </div>
+
+                <form id="contact-form">
+                    <input type="text" name="name" placeholder="Votre nom" required>
+                    <input type="email" name="email" placeholder="Votre adresse e-mail" required>
+                    <input type="text" name="subject" placeholder="Sujet" required>
+                    <textarea name="message" rows="6" placeholder="Décrivez votre projet..." required></textarea>
+                    <button type="submit" class="btn-primary">Envoyer</button>
+                    <p id="form-message"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <img src="logo2.png" alt="Maison Bloom" class="footer-logo">
+            <p id="footer-year"></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
